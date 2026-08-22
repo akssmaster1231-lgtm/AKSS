@@ -1,0 +1,11 @@
+{
+  "name": "AKSelling",
+  "description": "An e-commerce online shopping application with product categories, lightning deals, video reels, cart, checkout, orders tracking, and seller portal.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
